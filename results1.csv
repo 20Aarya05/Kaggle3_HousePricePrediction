@@ -1,0 +1,8 @@
+Model,RMSE,Best Params
+XGB,27223.642969,"{'subsample': 0.8, 'reg_lambda': 1, 'reg_alpha': 0.1, 'n_estimators': 500, 'max_depth': 3, 'learning_rate': 0.05, 'gamma': 0.3, 'colsample_bytree': 0.8}"
+RF,29707.572545,"{'n_estimators': 300, 'min_samples_split': 2, 'min_samples_leaf': 1, 'max_features': 'sqrt', 'max_depth': 20}"
+LGB,29221.133466,"{'subsample': 0.7, 'num_leaves': 31, 'n_estimators': 800, 'max_depth': 20, 'learning_rate': 0.01, 'colsample_bytree': 0.7}"
+GBR,28478.824808,"{'subsample': 0.6, 'n_estimators': 500, 'max_depth': 4, 'learning_rate': 0.05}"
+SVR,33541.299679,"{'svr__kernel': 'linear', 'svr__gamma': 'scale', 'svr__epsilon': 0.2, 'svr__C': 100}"
+Ridge,34119.598985,{'alpha': 1}
+Lasso,34162.113734,{'alpha': 1}
